@@ -26,7 +26,7 @@ Everything lives in `index.html`:
 1. **Nav** — Fixed top navbar with mobile hamburger menu
 2. **Hero** — Typing effect headline, terminal card (styled as ROS 2 CLI output), CTAs, social links
 3. **About** — Photo, bio text, deployment stats, education, key achievements
-4. **Projects** — Filterable card grid (tags: Navigation, LiDAR, Hardware, Competition) with detail modals
+4. **Projects** — Filterable card grid (tags: Navigation, Fleet, LiDAR, Hardware, Competition) with detail modals
 5. **Experience** — Timeline of 6 roles (Movel AI, Widya Robotics, Niagraha Tech, UGM, Re-link Plastics, BMKG)
 6. **Skills** — 6 category cards (Languages, Robotics, Perception, Platforms, Tools, Integration)
 7. **Testimonials** — 6 Fiverr client reviews with country flags and star ratings
